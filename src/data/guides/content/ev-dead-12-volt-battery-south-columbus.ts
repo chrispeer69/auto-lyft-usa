@@ -80,7 +80,7 @@ export default {
     {
       heading: "Read next",
       paragraphs: [
-        "If your car died at a station instead of at home, our guide to an [EV stuck at a charger](/guides/ev-stuck-at-a-charger) covers cable releases and what to try in order. For transport mode and how an electric car rides on the truck, read [what to know before your electric car is towed](/guides/towing-an-electric-car).",
+        "If your car died at a station instead of at home, our guide to an [EV stuck at a charger](/guides/ev-stuck-at-a-charger) covers cable releases and what to try in order. If it went dark on an upper level of a parking deck, read how a [dead EV gets down from a parking garage](/guides/ev-in-a-parking-garage-low-clearance). For transport mode and how an electric car rides on the truck, read [what to know before your electric car is towed](/guides/towing-an-electric-car).",
       ],
     },
   ],
@@ -91,7 +91,7 @@ export default {
     },
     {
       q: "Does jumping an EV add range?",
-      a: "No. A boost only wakes the low-voltage system so the car can start up and recharge the small battery from the drive pack. It adds no driving range.",
+      a: "No. A boost only brings the low-voltage side back to life, which lets the car start up and recharge the small battery from the drive pack. It adds no driving range.",
     },
     {
       q: "Can I use my electric car to jump another car?",

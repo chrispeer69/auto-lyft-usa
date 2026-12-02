@@ -62,6 +62,7 @@ export default {
         "Each week our dispatchers add a short guide for electric car drivers. The newest are listed first.",
       ],
       bullets: [
+        "[Your EV Died Inside a Parking Deck: How It Gets Down to the Street](/guides/ev-in-a-parking-garage-low-clearance): what to do while you wait when a dead car is stuck on an upper level.",
         "[Your EV Is Locked and Dark: Dealing With a Flat 12-Volt Battery](/guides/ev-dead-12-volt-battery-south-columbus): why a car with range can still play dead, and how to wake it or get it moved.",
         "[Stuck at the Plug: When Your EV Won't Unlatch, Wake or Leave a Charger](/guides/ev-stuck-at-a-charger): what to try when the cable stays locked or the car won't start after a session.",
         "[Your EV Hit Zero on I-71 South](/guides/ev-out-of-charge-on-i-71-south): what an empty pack means on the interstate, and how the car reaches a working plug.",
@@ -70,7 +71,7 @@ export default {
     {
       heading: "Models we tow often, and what to know about each",
       paragraphs: [
-        "These notes are general. Your owner's manual is the final word on how your car should be moved.",
+        "These notes are general. For your exact car, the owner's manual decides how it gets moved.",
       ],
       bullets: [
         "Tesla Model 3, Model Y, Model S and Model X: transport mode is set from the touchscreen and needs 12-volt power. Tow eyes thread into the front bumper behind a small cover.",

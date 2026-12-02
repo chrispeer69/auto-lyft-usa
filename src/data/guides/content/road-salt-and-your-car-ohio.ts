@@ -36,7 +36,7 @@ export default {
       ],
       bullets: [
         "Before the first storm, get a full wash and a coat of wax. Wax gives the paint a layer that salt has to get through first.",
-        "Pick a car wash with an underbody spray, and use it. That rinse matters more than the soap on the hood.",
+        "Choose a wash that sprays the underside of the car, and pay for that option. That rinse matters more than the soap on the hood.",
         "Wash after a run of salty roads, not in the middle of one. Once the streets dry out, rinse off what the last storm left.",
         "Go on a day that stays above freezing, and wash early in the afternoon so the car can dry before night.",
         "After the wash, wipe the door seals and open and close each door a few times. A wet rubber seal can freeze the door shut overnight.",
@@ -88,7 +88,7 @@ export default {
   ],
   faqs: [
     {
-      q: "How often should I wash my car in an Ohio winter?",
+      q: "During an Ohio winter, how often should my car get washed?",
       a: "Whenever the roads dry out after a salty stretch, with an underbody rinse each time. Pick a day above freezing so the car dries before night.",
     },
     {
