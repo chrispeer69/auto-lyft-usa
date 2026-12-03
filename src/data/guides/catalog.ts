@@ -2,6 +2,7 @@
 export interface GuideEntry { slug: string; topic: string }
 export const GUIDES: GuideEntry[] = [
   { slug: "ev-in-a-parking-garage-low-clearance", topic: "[EV weekly] Dead EV inside a parking deck: parking lock and dark 12-volt battery, first five minutes, trying a boost and transport mode, skates and dollies down the ramps, loading at the curb, smoke means leave and call 911" },
+  { slug: "stuck-in-snow-parked-car-columbus", topic: "Early-winter Columbus snow and refreeze: a parked car trapped by a plow ridge, ice pad or high-centering, tailpipe/CO first, a dig-out order, grip and gentle rocking, safety around spinning tires, when to stop and call for a winch-out, costs" },
   { slug: "frozen-parking-brake-wheels-wont-roll", topic: "Early-winter Columbus freeze after slush or rain: parking brake iced on, signs it's the brake, a gentle release routine, what not to do, prevention habits per the owner's manual, flatbed with wheel skates when a wheel stays locked" },
   { slug: "ev-dead-12-volt-battery-south-columbus", topic: "[EV weekly] EV locked and dark with range left: the small 12-volt battery, getting inside, boosting only at maker-approved points, when it becomes a dolly-and-flatbed tow, winter habits" },
   { slug: "dead-key-fob-push-button-car-wont-start", topic: "Cold mornings and keyless cars: weak fob coin cell vs. weak 12V battery, reading the dash, the hidden metal key, backup fob spots for push-button start, swapping the cell, when it is a jump, lockout or tow" },
