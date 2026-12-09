@@ -51,7 +51,7 @@ export default {
       ],
       bullets: [
         "Signal, slow down and get as far right as you can, ideally off at an exit or onto a wide shoulder.",
-        "Hazard lights on. Call 911 first if anyone is hurt, smoke appears, or the car is stuck in a lane with traffic moving past.",
+        "Hazard lights on. Call 911 first if anyone is hurt, smoke appears, or your car sits where passing traffic could hit it.",
         "On the interstate, keep everyone buckled in unless the car is unsafe; then move away from traffic, behind the guardrail if there is one.",
         "Note the direction you were going, the most recent exit sign or mile post, and the car's make and model. Dispatch needs all of it.",
         "Don't let a stranger hook the car up just because they stopped. Ask for the price first and agree on where the car is going.",

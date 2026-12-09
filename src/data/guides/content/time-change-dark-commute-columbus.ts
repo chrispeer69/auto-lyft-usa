@@ -47,7 +47,7 @@ export default {
         "A breakdown at night is more dangerous than the same breakdown at noon, because other drivers see you later. What to do in the first minute:",
       ],
       bullets: [
-        "Pull well clear of the travel lanes, or take the next exit if the car will still roll.",
+        "Pull well clear of the travel lanes, or coast off at the next exit if the car still rolls.",
         "Hazard lights on right away. Leave the headlights or parking lights on too if the battery allows, so you can be seen from both directions.",
         "On an interstate or a busy highway, stay buckled in the car unless it is on fire or you can walk well away from traffic to a safe spot behind a barrier. Standing beside the car in the dark is the riskiest place to be.",
         "Use your phone's map to get your exact location, a nearby exit number or mile marker, and the direction you are traveling. A dispatcher can send help faster when they know exactly where you are.",

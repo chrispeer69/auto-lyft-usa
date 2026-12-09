@@ -51,7 +51,7 @@ export default {
   },
   cta: {
     heading: "In a ditch on Mink Street or Green Chapel Road?",
-    text: "Read us the road name and the nearest crossroad or mailbox number, and the dispatcher will tell you honestly how the trip out to Licking County looks tonight.",
+    text: "Read us the road name and the nearest crossroad or mailbox number, and the dispatcher will give you a straight read on the trip out to Licking County tonight.",
   },
   nap: {
     heading: "A long haul back from Licking County",

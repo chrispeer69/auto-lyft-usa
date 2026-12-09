@@ -66,7 +66,7 @@ export default {
       name: "I-270 and the two-lane road to Powell",
       paragraphs: [
         "The freeway stops at the outerbelt, exit 12. Beyond it, 315 is briefly a divided road, then a two-lane country road with curves, narrow shoulders and deer at dusk. It meets SR-750, Powell Road, at exit 15 in Delaware County, and ends at US-23 farther north.",
-        "On the two-lane stretch, pull into a driveway or side road if you can rather than stopping in the lane. This is the far end of the route from our yard; the dispatcher will tell you honestly how long the wait is. Our [Powell page](/areas/powell-oh) covers the town.",
+        "On the two-lane stretch, pull into a driveway or side road if you can rather than stopping in the lane. This is the far end of the route from our yard; the dispatcher will give you a straight answer on the wait. Our [Powell page](/areas/powell-oh) covers the town.",
       ],
       exits: [
         { exit: "12", road: "I-270", note: "End of the freeway" },

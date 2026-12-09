@@ -53,7 +53,7 @@ export default {
   faqs: [
     {
       q: "What does Columbus State towing cost to a shop nearby?",
-      a: "Take the $125 hook-up, add $7 for each mile your car rides on the flatbed, then add $4 a mile for our drive from Harrisburg Pike to campus. A shop close to downtown keeps the loaded miles low. Weekend and late-night surcharges apply when they apply, and Ohio sales tax goes on top. Call with the shop's address and the dispatcher gives you the total before you agree to anything.",
+      a: "Take the $125 hook-up, add $7 for each mile your car rides on the flatbed, then add $4 a mile for our drive from Harrisburg Pike to campus. A shop close to downtown keeps the loaded miles low. Weekend and late-night surcharges apply when they apply, and Ohio sales tax goes on top. Call with the shop's address and the dispatcher quotes the total before you agree to anything.",
     },
     {
       q: "My class ends late and my car won't start. Will anyone answer?",

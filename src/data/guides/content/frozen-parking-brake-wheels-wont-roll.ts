@@ -36,7 +36,7 @@ export default {
       heading: "What to try, in order",
       paragraphs: ["Work through this slowly. Patience costs nothing; force can cost a cable or a tire."],
       bullets: [
-        "Make sure the parking brake is fully released. Pull the lever up slightly and push it down, or press and release the button with your foot on the service brake.",
+        "Check that the parking brake is all the way off. Pull the lever up slightly and push it down, or press and release the button with your foot on the service brake.",
         "Wait a few minutes and try the release again. If you sit inside with the engine running, first clear any snow packed around the tailpipe.",
         "Shift gently between Drive and Reverse, using light throttle, to rock the car a few inches each way. Often that breaks the ice loose.",
         "Clear any frozen slush packed around the tires so they aren't stuck to the ground.",

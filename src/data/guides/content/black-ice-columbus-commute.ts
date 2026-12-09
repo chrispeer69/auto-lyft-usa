@@ -58,7 +58,7 @@ export default {
     {
       heading: "If the slide ends in a crash",
       paragraphs: [
-        "Injuries, smoke, flames or a car stopped in a live lane mean 911 comes before anything else. Turn on your hazards. On a highway, stay buckled in unless the car is in danger; other drivers will be sliding on the same patch.",
+        "Injuries, smoke, flames or a car stopped in a live lane mean 911 comes before anything else. Turn on your hazards. On a highway, keep your belt on and stay put unless the car is in danger; other drivers will be sliding on the same patch.",
         "On a quiet street with no injuries, move to a safe spot, swap insurance details, and take photos of the cars and the road surface. Ice on the pavement belongs in the picture. Our [after-a-crash guide](/guides/after-a-car-accident-ohio) walks through the paperwork.",
         "Don't drive a car that took a hard hit to a wheel or the front end. A bent tie rod or a cracked radiator can turn a short drive into a second breakdown. We load damaged cars on a [flatbed](/towing/flatbed-towing) and take them to the body shop or the mechanic you pick. If the car simply slid off the road with no damage, a [winch-out](/towing/winch-out) may be all it needs.",
       ],

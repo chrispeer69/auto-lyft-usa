@@ -1,6 +1,7 @@
 /* Driver guides (the blog). Copy for each lives in ./content/<slug>.ts (type Guide). */
 export interface GuideEntry { slug: string; topic: string }
 export const GUIDES: GuideEntry[] = [
+  { slug: "ev-long-distance-tow", topic: "[EV weekly] EV quits far from Columbus on a holiday trip: shoulder safety, empty pack vs. dark 12-volt vs. real fault, fix it there or bring it home, how a long run rides the deck, what to have ready, EV rate card" },
   { slug: "icy-hill-car-sliding-columbus", topic: "December ice on Columbus side-street climbs (Hilltop, Franklinton, ramps): sizing up a hill, tires spinning halfway up, backing down, sliding backward and aiming for the curb, icy descents, when to call a winch-out, costs, parking on a slope overnight" },
   { slug: "ev-in-a-parking-garage-low-clearance", topic: "[EV weekly] Dead EV inside a parking deck: parking lock and dark 12-volt battery, first five minutes, trying a boost and transport mode, skates and dollies down the ramps, loading at the curb, smoke means leave and call 911" },
   { slug: "stuck-in-snow-parked-car-columbus", topic: "Early-winter Columbus snow and refreeze: a parked car trapped by a plow ridge, ice pad or high-centering, tailpipe/CO first, a dig-out order, grip and gentle rocking, safety around spinning tires, when to stop and call for a winch-out, costs" },

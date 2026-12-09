@@ -69,7 +69,7 @@ export default {
     },
     {
       q: "My car overheated in the traffic leaving the riverfront. What now?",
-      a: "Pull over as soon as it is safe, switch off the engine and let it cool. Leave the radiator cap alone until everything under the hood has cooled, since the coolant is under pressure. If the temperature gauge rises again right away after restarting, or you see steam or a puddle of coolant, call us for a tow rather than driving further. Our overheating guide explains the safe steps.",
+      a: "Ease onto a shoulder or side street once you can do it calmly, switch off the engine and let it cool. Leave the radiator cap alone until everything under the hood has cooled, since the coolant is under pressure. If the temperature gauge rises again right away after restarting, or you see steam or a puddle of coolant, call us for a tow rather than driving further. Our overheating guide explains the safe steps.",
     },
     {
       q: "How long will I wait for a truck on fireworks night?",

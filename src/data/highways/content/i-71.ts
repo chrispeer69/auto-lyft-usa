@@ -90,7 +90,7 @@ export default {
     "Your heading, north or south, plus the most recent exit (its name works if the number went by too fast)",
     "Main line, ramp, or the shoulder of a ramp; and whether any wheel is over the white line",
     "What the car did: a bang and a pull (tire), a slow fade (fuel or alternator), steam (overheating), or nothing at all",
-    "Whether you have a usable spare and the wheel-lock key",
+    "Whether your spare is usable and you have the wheel-lock key",
     "Make, model, and whether it runs on a battery pack or drives all four wheels",
     "The shop or address for the car if it has to ride, and whether anyone is there to take it",
   ],

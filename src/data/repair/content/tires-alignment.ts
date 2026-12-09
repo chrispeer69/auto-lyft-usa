@@ -52,7 +52,7 @@ export default {
     },
     {
       q: "My car has no spare. What are my options?",
-      a: "Lots of newer models ship with only a sealant-and-compressor kit in the trunk. The kit can seal a small tread puncture, but it will not help with a sidewall cut, a large gash or a blowout. In those cases the car needs to ride to a tire shop on a flatbed. Call the store first to confirm it has your size in stock, and we will deliver the car there.",
+      a: "Lots of newer models ship with only a sealant-and-compressor kit in the trunk. The kit can seal a small tread puncture, but it will not help with a sidewall cut, a large gash or a blowout. In those cases the car should go to a tire shop on a flatbed. Call the store first to confirm it has your size in stock, and we will deliver the car there.",
     },
     {
       q: "Can my car be towed with a shredded tire?",
