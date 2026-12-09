@@ -25,7 +25,7 @@ export default {
     {
       heading: "Work out what actually failed",
       paragraphs: [
-        "Your answer here decides the whole trip. Before you call, check three things.",
+        "Your answer here decides the whole trip. Before you call, run through this list.",
       ],
       bullets: [
         "Range: does the screen show charge left, or is the pack empty?",
