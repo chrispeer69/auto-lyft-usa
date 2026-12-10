@@ -36,5 +36,6 @@ export const GUIDES: GuideEntry[] = [
   { slug: "flat-tire-on-the-interstate", topic: "Flat tire on I-270 or I-71: whether to change it yourself, how to wait safely, spare-tire limits" },
   { slug: "keys-locked-in-car", topic: "Keys locked in the car: what to try, what not to do, how a lockout service opens a door without damage, kids/pets inside" },
   { slug: "cold-start-noises-and-warning-lights", topic: "Late-fall cold starts in Columbus: belt squeal, rotor rust scrape, cold tick and tailpipe vapor that fade vs. noises that do not, red/amber dash lights, roadside steps, tow-or-drive call, tow and jump costs" },
+  { slug: "slid-into-curb-on-ice-wheel-damage", topic: "December ice slides into a curb in Columbus: hidden rim, tire and tie-rod damage after a sideways hit, safety first, a walk-around checklist, slow test roll, drive-or-tow signs, spare vs. flatbed or dollies, tow and tire-change costs" },
 ];
 export const guidePath = (slug: string) => `/guides/${slug}`;
