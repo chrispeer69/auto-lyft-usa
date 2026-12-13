@@ -61,7 +61,7 @@ export default {
     {
       heading: "Don't drive on a soft pedal",
       paragraphs: [
-        "A rusted brake line can hold for months and then burst on the next hard stop. When it goes, the pedal can drop almost to the floor. If that happens while you're driving, pump the pedal, shift to a lower gear, and use the parking brake gently to slow down. Steer to the shoulder or a side street and put the hazards on. Dial 911 before anything else if someone is injured or the car is stuck in moving traffic.",
+        "A rusted brake line can hold for months and then burst on the next hard stop. When it goes, the pedal can drop almost to the floor. If that happens while you're driving, pump the pedal, shift to a lower gear, and use the parking brake gently to slow down. Steer to the shoulder or a side street and put the hazards on. An injury, or a car stranded among moving traffic, means 911 before any other call.",
         "Once the car is stopped, leave it stopped. Don't try to creep it home or to a shop a few miles away. We can haul it to the mechanic you already trust with [repair shop towing](/towing/repair-shop-towing), or drop it at an independent partner shop. We are not a repair shop; the shop finds the problem and quotes the work. A car with failing brakes rides on a [flatbed](/towing/flatbed-towing), so it never has to roll or stop on its own.",
         "A car that is already stuck on a busy road needs [emergency towing](/towing/emergency-towing). Keep [a winter kit in the car](/guides/winter-emergency-kit-central-ohio) so the wait is warm.",
       ],

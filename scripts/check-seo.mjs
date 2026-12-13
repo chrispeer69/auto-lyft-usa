@@ -80,6 +80,21 @@ for (const file of walk(DIST).filter((f) => f.endsWith(".html") && !/^google[0-9
   pages.push({ path, file, title, description, noindex, h1: h1s[0]?.text.trim() ?? "", text, words, links });
 }
 
+// One <main> per page, a page with its own photo shares that photo (home keeps
+// the brand card), and the guide feed lists the newest guides.
+for (const p of pages) {
+  const root = parse(readFileSync(p.file, "utf8"));
+  if (root.querySelectorAll("main").length !== 1) errors.push(`${p.path}: needs exactly one <main>`);
+  const hero = root.querySelector("img.hero-bg")?.getAttribute("src");
+  const og = root.querySelector('meta[property="og:image"]')?.getAttribute("content");
+  if (hero && p.path !== "/" && og !== SITE + hero) errors.push(`${p.path}: og:image is not the page photo`);
+}
+const feedFile = join(DIST, "guides", "rss.xml");
+const feed = existsSync(feedFile) ? readFileSync(feedFile, "utf8") : "";
+const feedItems = (feed.match(/<item>/g) ?? []).length;
+const guideCount = pages.filter((p) => p.path.startsWith("/guides/")).length;
+if (feedItems !== Math.min(50, guideCount)) errors.push(`/guides/rss.xml: ${feedItems} items for ${guideCount} guides`);
+
 // Uniqueness across indexable pages.
 for (const key of ["title", "description", "h1"]) {
   const seen = new Map();

@@ -10,7 +10,7 @@ export default {
   intro: [
     "Motor oil coats every moving part in the engine with a thin film that keeps metal from touching metal. It also carries heat away and holds dirt until the filter catches it. Over time oil breaks down and the filter clogs, which is why manufacturers set change intervals by miles, months and driving conditions. The other fluids matter as well: coolant, transmission fluid, brake fluid and power steering fluid each protect a system that fails expensively when the fluid runs low or turns to sludge.",
     "A routine oil change is something you drive to. The tow makes sense when the red oil-pressure lamp lights up, when you hear ticking or knocking that grows louder, when oil is pouring out after a drain plug or filter lets go, or when the dipstick comes up dry. Running an engine without oil pressure can ruin its bearings in minutes. Shut it off and call for help instead of gambling on the last few miles.",
-    "We don't change oil. We bring a flatbed, load the car and take it to your shop or an independent partner shop that does fluid service and leak diagnosis. That shop checks the engine, explains what it found and puts its estimate in writing before doing the work. The [repair shop towing](/towing/repair-shop-towing) page describes how drop-offs work, including after hours.",
+    "We don't change oil. Our flatbed carries it to the garage you use, or to an independent partner shop that does fluid service and leak diagnosis. That shop checks the engine, explains what it found and puts its estimate in writing before doing the work. The [repair shop towing](/towing/repair-shop-towing) page describes how drop-offs work, including after hours.",
   ],
   jobs: [
     { title: "Oil and filter change", text: "Old oil is drained, the filter is replaced and the engine is refilled with the grade and amount the manufacturer specifies." },
@@ -32,7 +32,7 @@ export default {
   faqs: [
     {
       q: "What should I do if the oil pressure light comes on?",
-      a: "Get off the road as soon as it is safe and shut the engine off. Low oil pressure means parts are not being lubricated, and damage happens fast. Once the engine cools, check the dipstick. If the oil is very low, adding some may turn the light off, but whatever caused the loss still needs a shop. If the light stays on with oil at the full mark, do not restart the engine.",
+      a: "Pull off at the first safe spot and switch the engine off. Low oil pressure means parts are not being lubricated, and damage happens fast. Once the engine cools, check the dipstick. If the oil is very low, adding some may turn the light off, but whatever caused the loss still needs a shop. If the light stays on with oil at the full mark, do not restart the engine.",
     },
     {
       q: "My quick-lube place didn't tighten the drain plug. What now?",

@@ -18,7 +18,7 @@ const faqs: Faq[] = [
 ];
 const schema = [itemListNode(path, HIGHWAY_PAGES.map((h) => ({ name: h.label, path: highwayPath(h.slug) })))];
 ---
-<Base title="Highway Breakdowns Around Columbus" description="Broke down on I-71, I-270, I-70, US-23, SR-315 or I-670? Road-by-road exits, safety steps and what to tell dispatch, 24-7. Call (614) 714-5785." path={path} pageType={["WebPage", "CollectionPage"]} crumbs={[{ name: "Highways", path }]} schema={schema} faqs={faqs}>
+<Base photo={PHOTOS.highway} title="Highway Breakdowns Around Columbus" description="Broke down on I-71, I-270, I-70, US-23, SR-315 or I-670? Road-by-road exits, safety steps and what to tell dispatch, 24-7. Call (614) 714-5785." path={path} pageType={["WebPage", "CollectionPage"]} crumbs={[{ name: "Highways", path }]} schema={schema} faqs={faqs}>
   <Hero image={PHOTOS.highway} eyebrow="Highway breakdowns" h1="Stalled on a Columbus Freeway? Start With Your Road" lede="Each page below walks one road from end to end: the exits drivers name when they call, the spots with no shoulder, and what the dispatcher needs to find you fast." />
   <section class="band">
     <div class="wrap">

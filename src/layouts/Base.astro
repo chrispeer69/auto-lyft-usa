@@ -19,6 +19,7 @@ import {
 } from "../lib/schema";
 import type { Faq } from "../data/types";
 import LASTMOD from "../data/lastmod.json";
+import { webpSize } from "../lib/webpSize";
 
 interface Props {
   /** Page part of the title; the brand suffix is added unless `fullTitle` is set. */
@@ -33,7 +34,8 @@ interface Props {
   schema?: Node[];
   /** FAQs rendered on the page; emitted as the page's one FAQPage node. */
   faqs?: Faq[];
-  ogImage?: string;
+  /** The page's own hero photo; used as its share image instead of the brand card. */
+  photo?: { src: string; alt: string };
   ogType?: "website" | "article";
   datePublished?: string;
   dateModified?: string;
@@ -52,7 +54,7 @@ const {
   pageType,
   schema = [],
   faqs = [],
-  ogImage = "/og.png",
+  photo,
   ogType = "website",
   datePublished,
   dateModified,
@@ -64,6 +66,10 @@ const {
 const lastmod: Record<string, string> = LASTMOD.paths;
 const prefixes: Record<string, string> = (LASTMOD as { prefixes?: Record<string, string> }).prefixes ?? {};
 const modified = dateModified ?? lastmod[path] ?? Object.entries(prefixes).find(([pre]) => path.startsWith(pre))?.[1] ?? LASTMOD.default;
+
+const ogImage = photo?.src ?? "/og.png";
+const ogAlt = photo?.alt ?? `${COMPANY.name}: 24-7 towing in Columbus, Ohio`;
+const ogSize = photo ? webpSize(photo.src) : { width: 1200, height: 630 };
 
 const docTitle = fullTitle ? title : `${title}${TITLE_SUFFIX}`;
 const canonical = abs(path);
@@ -114,14 +120,14 @@ const robots = notFound ? "noindex, nofollow" : noindex ? "noindex, follow" : "i
     <meta property="og:description" content={description} />
     {!notFound && <meta property="og:url" content={canonical} />}
     <meta property="og:image" content={abs(ogImage)} />
-    <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content={`${COMPANY.name}: 24-7 towing in Columbus, Ohio`} />
+    <meta property="og:image:width" content={ogSize.width} />
+    <meta property="og:image:height" content={ogSize.height} />
+    <meta property="og:image:alt" content={ogAlt} />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={docTitle} />
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content={abs(ogImage)} />
-    <meta name="twitter:image:alt" content={`${COMPANY.name}: 24-7 towing in Columbus, Ohio`} />
+    <meta name="twitter:image:alt" content={ogAlt} />
     <meta name="geo.region" content="US-OH" />
     <meta name="geo.placename" content="Columbus, Ohio" />
     <meta name="geo.position" content={`${COMPANY.geo.lat};${COMPANY.geo.lng}`} />
@@ -133,6 +139,7 @@ const robots = notFound ? "noindex, nofollow" : noindex ? "noindex, follow" : "i
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <link rel="manifest" href="/site.webmanifest" />
     <link rel="sitemap" href="/sitemap.xml" />
+    <link rel="alternate" type="application/rss+xml" title={`${COMPANY.name} driver guides`} href="/guides/rss.xml" />
     <script type="application/ld+json" set:html={jsonLd} />
   </head>
   <body>

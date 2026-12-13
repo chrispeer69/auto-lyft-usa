@@ -48,7 +48,7 @@ export default {
       ],
       bullets: [
         "Take your foot off the gas. Don't stomp the brake.",
-        "Look at the open lane or shoulder where you want the car to go. Your hands follow your eyes.",
+        "Look at the open lane or shoulder you are aiming for. Your hands follow your eyes.",
         "Steer smoothly toward that spot. If the back end swings right, steer right; if it swings left, steer left. Expect to correct back the other way as grip returns.",
         "If the front tires slide straight ahead in a turn, ease off the gas and unwind the wheel slightly so the tires can bite again.",
         "With anti-lock brakes, press firmly and keep pressing; the pulsing is normal. Without ABS, squeeze the pedal gently and release if the wheels lock.",

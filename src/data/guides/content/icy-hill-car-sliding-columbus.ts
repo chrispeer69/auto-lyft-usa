@@ -96,7 +96,7 @@ export default {
       a: "No. Spinning melts a film of water on top of the ice and makes it slicker. Back down slowly to flat ground and pick a different route.",
     },
     {
-      q: "What do I do if my car slides backward down a hill?",
+      q: "My car is sliding back down the hill. What now?",
       a: "Keep firm pressure on the brake, steer gently, and aim the rear toward the curb on the low side if you can't stop. Once it stops, put it in park and turn on your hazards.",
     },
     {

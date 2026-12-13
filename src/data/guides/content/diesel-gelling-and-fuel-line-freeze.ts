@@ -50,7 +50,7 @@ export default {
       paragraphs: [
         "Stop cranking after a few tries. Long cranking runs down the batteries and heats the starter without moving gelled fuel anywhere. If you suspect the batteries too, our [jump-start](/towing/jump-start) service can rule them out, but a strong crank with no fire usually means fuel.",
         "Never put a torch, heat gun or open flame near a fuel tank, filter or line, and don't pour gasoline into a diesel to thin it. That old trick can damage modern injection systems. If the manual names an emergency treatment for gelled fuel, use that, then give the truck time in a warm place.",
-        "If the truck died in a live lane or on a narrow shoulder, get yourself away from traffic first. Call 911 if anyone is hurt or the vehicle is blocking a lane, then call us.",
+        "If the truck died in a live lane or on a narrow shoulder, get yourself away from traffic first. An injury or a blocked lane is a job for 911 first; we come second.",
       ],
     },
     {

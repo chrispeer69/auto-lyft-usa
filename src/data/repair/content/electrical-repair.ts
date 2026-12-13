@@ -32,7 +32,7 @@ export default {
   faqs: [
     {
       q: "How do I know if it's the battery or the alternator?",
-      a: "A rough rule: if the car starts after a jump and then dies again within minutes, or the battery light comes on while you drive, the alternator is a strong suspect. If it starts fine after a jump and runs all day but is dead again the next morning, look at the battery or a parasitic drain. Only a proper test confirms it, which is why a shop checks both.",
+      a: "A rough rule: if the car starts after a jump and then dies again within minutes, or the charging lamp glows on the road, the alternator is a strong suspect. If it starts fine after a jump and runs all day but is dead again the next morning, look at the battery or a parasitic drain. Only a proper test confirms it, which is why a shop checks both.",
     },
     {
       q: "You offer jump starts. Why would I need a tow instead?",

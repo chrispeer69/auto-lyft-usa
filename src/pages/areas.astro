@@ -20,6 +20,7 @@ const faqs: Faq[] = [
 const schema = [itemListNode(path, [{ name: "Columbus", path: "/areas/columbus-oh" }, ...towns.map((t) => ({ name: `${t.name}, OH`, path: cityPath(t.slug) }))])];
 ---
 <Base
+  photo={PHOTOS.city}
   title="Towns We Tow In Around Columbus, OH"
   description={`Auto Lyft USA tows in Columbus and the Central Ohio towns around it. Find your town, its ZIP codes and its distance from our yard. (614) 714-5785.`}
   path={path}

@@ -40,7 +40,7 @@ export default {
     {
       heading: "Many newer cars have no spare at all",
       paragraphs: [
-        "To save weight and space, a lot of recent cars come with a tire inflator and a bottle of sealant instead of a spare. Check under the trunk floor before you need it. A sealant kit can work for a small puncture in the tread, like a nail or screw. It will not fix a cut sidewall, a large gash, or a tire that has come off the rim. If you use sealant, tell the tire shop, because it has to be cleaned out and can affect a repair.",
+        "To save weight and space, a lot of recent cars come with a tire inflator and a bottle of sealant instead of a spare. Check under the trunk floor before you need it. A sealant kit can work for a small puncture in the tread, like a nail or screw. It will not fix a cut sidewall, a large gash, or rubber that has separated from the rim. If you use sealant, tell the tire shop, because it has to be cleaned out and can affect a repair.",
         "Run-flat tires are another approach. They are built to carry the car for a limited distance after losing air, commonly around 50 miles at speeds up to about 50 mph, though the figures vary by tire and maker. Check your manual and get to a tire shop soon.",
         "If there is no usable spare, or two tires are damaged, the answer is a tow to a tire shop. We can take the car to your own shop or to an independent partner for [tire and alignment work](/repair/tires-alignment).",
       ],

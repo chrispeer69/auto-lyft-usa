@@ -1,6 +1,11 @@
 /* Driver guides (the blog). Copy for each lives in ./content/<slug>.ts (type Guide). */
 export interface GuideEntry { slug: string; topic: string }
 export const GUIDES: GuideEntry[] = [
+  { slug: "keys-locked-in-running-car-columbus", topic: "Winter warm-up lockout: engine running with the doors locked, people and fumes first, what to tell dispatch, how the door is opened, cost" },
+  { slug: "no-spare-inflator-kit-car", topic: "Flat on a car with no spare: reading the damage, when the sealant kit is worth trying, when the car rides to a tire shop, sample prices, trunk check" },
+  { slug: "car-running-hot-in-winter", topic: "Overheating on a freezing day with a cold heater: frozen or low coolant, stuck thermostat, what to do, why not to restart, tow cost" },
+  { slug: "shifter-stuck-in-park-cold-morning", topic: "Shifter will not leave Park: brake lamps, slope and parking pin, shift-lock release, when to stop, how a locked car is loaded" },
+  { slug: "moving-a-non-running-car-columbus", topic: "Towing a car that does not run from a yard, alley or garage: assessing the spot, photos, proof of ownership, destination, worked price" },
   { slug: "ev-long-distance-tow", topic: "[EV weekly] EV quits far from Columbus on a holiday trip: shoulder safety, empty pack vs. dark 12-volt vs. real fault, fix it there or bring it home, how a long run rides the deck, what to have ready, EV rate card" },
   { slug: "icy-hill-car-sliding-columbus", topic: "December ice on Columbus side-street climbs (Hilltop, Franklinton, ramps): sizing up a hill, tires spinning halfway up, backing down, sliding backward and aiming for the curb, icy descents, when to call a winch-out, costs, parking on a slope overnight" },
   { slug: "ev-in-a-parking-garage-low-clearance", topic: "[EV weekly] Dead EV inside a parking deck: parking lock and dark 12-volt battery, first five minutes, trying a boost and transport mode, skates and dollies down the ramps, loading at the curb, smoke means leave and call 911" },

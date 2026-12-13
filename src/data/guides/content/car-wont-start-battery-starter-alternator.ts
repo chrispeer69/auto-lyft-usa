@@ -18,7 +18,7 @@ export default {
     {
       heading: "Signs that point to the battery",
       paragraphs: [
-        "A weak battery is by far the most common reason a car will not start, especially on the first cold mornings of a Central Ohio fall. The giveaway is a rapid clicking or chattering when you turn the key. That noise is the starter solenoid trying to engage, failing for lack of power, and trying again many times a second.",
+        "A weak battery is behind more no-start calls than anything else, especially on the first cold mornings of a Central Ohio fall. The giveaway is a rapid clicking or chattering when you turn the key. That noise is the starter solenoid trying to engage, failing for lack of power, and trying again many times a second.",
       ],
       bullets: [
         "Rapid clicking, or a slow, labored crank that sounds like the engine is wading through mud.",

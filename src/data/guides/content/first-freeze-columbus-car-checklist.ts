@@ -25,7 +25,7 @@ export default {
     {
       heading: "Batteries feel the first cold morning",
       paragraphs: [
-        "Cold slows the chemistry inside a battery just as thicker oil makes the engine harder to crank. A battery that summer heat has already worn down often gives out on the first frosty morning of the year. If yours is four or more years old, or the engine has been cranking slowly, have it load-tested this week. Our [cold-weather battery guide](/guides/car-battery-cold-weather) explains how to read the results.",
+        "Cold slows the chemistry inside a battery just as thicker oil makes the engine harder to crank. A battery that summer heat has already worn down often gives out on the first frosty morning of the year. If yours is four or more years old, or if starts have sounded sluggish lately, have it load-tested this week. Our [cold-weather battery guide](/guides/car-battery-cold-weather) explains how to read the results.",
       ],
     },
     {

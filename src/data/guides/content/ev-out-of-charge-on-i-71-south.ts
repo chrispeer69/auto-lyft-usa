@@ -39,7 +39,7 @@ export default {
         "Smoke, a burning smell, or a hiss or pop coming from beneath the floor means get everyone out, move well away and call 911 first.",
         "Stuck in a travel lane? Dial 911 before anyone else, us included.",
         "On the shoulder, keep the hazards on and leave seat belts fastened if you stay inside.",
-        "If you must get out, exit on the side facing away from the lanes and wait behind the guardrail if there is one.",
+        "Getting out? Use a door on the far side from traffic and wait behind the guardrail if there is one.",
         "Note the nearest mile marker, exit sign or overpass. That is how the driver finds you.",
         "Keep your key card or phone key on you, and keep your phone charged with the car's USB port while it still works.",
       ],
@@ -48,7 +48,7 @@ export default {
       heading: "What to tell the dispatcher",
       paragraphs: [
         "Give us the make, model and year first. The owner's manual for that car decides how it is moved, and the dispatcher picks the truck from it. Every EV we haul travels with all four tires up, riding our [flatbed](/towing/flatbed-towing) deck, or lifted by one axle with dollies under the other two tires when the manual approves that. Longer runs ride the deck.",
-        "Then tell us which direction you were heading, what the dash shows, and whether the screen still lights up. Say where you want the car to go. That can be a fast charger you trust, your home charger, or a dealer if you think something more than range is wrong. Check the charging app in your car or on your phone for a station that shows as working before you choose.",
+        "Then tell us which direction you were heading, what the dash shows, and whether the screen still lights up. Name your destination. That can be a fast charger you trust, your home charger, or a dealer if you think something more than range is wrong. Check the charging app in your car or on your phone for a station that shows as working before you choose.",
         "The dispatcher gives a live estimate of when the truck will reach you. You will not get a minute count from us, because traffic on I-71 changes too fast to promise one.",
       ],
     },

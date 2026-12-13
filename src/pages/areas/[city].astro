@@ -50,6 +50,7 @@ const hero = HERO_IMAGES[c.slug] ?? PHOTOS.city;
 const shade = (i: number) => (i % 2 === 0 ? "band alt" : "band");
 ---
 <Base
+  photo={hero}
   title={title}
   description={c.description}
   path={path}

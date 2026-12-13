@@ -94,7 +94,7 @@ export default {
     },
     {
       q: "Is it safe to drive my car home after a minor crash?",
-      a: "Sometimes, but check first. Look for fluid under the car, a tire rubbing on the body, lights that no longer work, or a hood that will not latch. Any warning light, odd noise or pull in the steering is a reason to stop and arrange a tow. Driving a damaged car can turn a repairable problem into a bigger one.",
+      a: "Sometimes, but check first. Look for fluid under the car, a tire rubbing on the body, lights that no longer work, or a hood that no longer closes properly. Any warning light, odd noise or pull in the steering is a reason to stop and arrange a tow. Driving a damaged car often makes a modest repair much larger.",
     },
   ],
 } satisfies Omit<Guide, "slug">;

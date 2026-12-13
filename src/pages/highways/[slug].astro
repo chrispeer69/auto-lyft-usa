@@ -41,7 +41,7 @@ const priceRows: [string, string][] = [
   [`Overnight (${AFTER_HOURS_WINDOW})`, `+${usd(RATES.afterHours)}`],
 ];
 ---
-<Base title={h.title} description={h.description} path={path} crumbs={[{ name: "Highways", path: "/highways" }, { name: h.label, path }]} schema={schema} faqs={h.faqs}>
+<Base photo={PHOTOS.highway} title={h.title} description={h.description} path={path} crumbs={[{ name: "Highways", path: "/highways" }, { name: h.label, path }]} schema={schema} faqs={h.faqs}>
   <Hero image={PHOTOS.highway} eyebrow="Highway breakdowns" h1={h.h1} lede={h.lede} facts={[["Road", h.road.name], ["Dispatch", "24-7"], ["Emergency", "911, or #677 for the Patrol"]]} />
   <section class="band"><div class="wrap prose">{h.intro.map((t) => <p set:html={rich(t)} />)}</div></section>
   <section class="band alt" aria-labelledby="first-h">

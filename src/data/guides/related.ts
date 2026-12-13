@@ -21,6 +21,11 @@ const request: HelpLink = { href: "/request", label: "Request a tow", note: "Sen
 export const DEFAULT_HELP: HelpLink[] = [emergency, roadside, estimate];
 
 export const GUIDE_HELP: Record<string, HelpLink[]> = {
+  "keys-locked-in-running-car-columbus": [{ href: "/towing/car-lockout", label: "Car lockout", note: "A locked door opened while you stay beside the car." }, jump, request],
+  "no-spare-inflator-kit-car": [{ href: "/towing/flat-tire-change", label: "Flat tire change", note: "A usable spare fitted, or a ride to the tire shop." }, flatbed, rates],
+  "car-running-hot-in-winter": [emergency, flatbed, estimate],
+  "shifter-stuck-in-park-cold-morning": [{ href: "/towing/wheel-lift-towing", label: "Wheel-lift towing", note: "Dollies for tight spots and wheels that will not turn." }, flatbed, jump],
+  "moving-a-non-running-car-columbus": [flatbed, { href: "/towing/junk-car-removal", label: "Junk car removal", note: "Free haul-away when you have a signed title." }, estimate],
   "car-towed-from-private-lot-ohio": [privateLot, contact, flatbed],
   "after-a-car-accident-ohio": [accident, estimate, rates],
   "deer-collisions-ohio-fall": [accident, estimate, flatbed],

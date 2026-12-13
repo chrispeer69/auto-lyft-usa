@@ -19,6 +19,7 @@ const faqs: Faq[] = [
 const schema = [itemListNode(path, SERVICES.map((s) => ({ name: s.name, path: servicePath(s.slug) })))];
 ---
 <Base
+  photo={PHOTOS.highway}
   title="Towing & Roadside Services in Columbus"
   description={`Every Auto Lyft USA tow and roadside service in Columbus, OH: flatbed towing, EV transport, jump starts, lockouts, winch-outs, fleets. (614) 714-5785.`}
   path={path}

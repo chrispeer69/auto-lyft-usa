@@ -53,7 +53,7 @@ export default {
   },
   cta: {
     heading: "Off the road on US-42 or a Madison County back road?",
-    text: "Give us the road name and the nearest crossroad or mile marker, and we will price the run from Columbus before anyone sets out.",
+    text: "Give us the road name and whatever cross street or milepost is closest, and we will price the run from Columbus before anyone sets out.",
   },
   nap: {
     heading: "Bringing a London car back to Columbus",

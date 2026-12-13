@@ -52,6 +52,11 @@
 	header /go/* X-Robots-Tag "noindex, follow"
 	header /jobs X-Robots-Tag "noindex, follow"
 	header /llms-full.txt X-Robots-Tag "noindex"
+	header /guides/rss.xml {
+		Content-Type "application/rss+xml; charset=utf-8"
+		Cache-Control "public, max-age=3600"
+		X-Robots-Tag "noindex"
+	}
 
 	# build.format "file": /towing/x is dist/towing/x.html. No catch-all to the
 	# homepage (Google treats that as a soft 404).
