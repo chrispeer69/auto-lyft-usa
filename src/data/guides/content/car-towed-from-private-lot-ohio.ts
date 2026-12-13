@@ -20,7 +20,7 @@ export default {
       heading: "Tracking down the storage yard",
       paragraphs: [
         "Once you know the towing company, ask three things: the yard address, its release hours, and the total currently owed. Fees on a private-property tow usually include the tow itself plus daily storage that keeps adding up until the car leaves. Every day counts, so if the yard is open, go today rather than tomorrow.",
-        "Inside Columbus, cars removed by police order typically go to the city impound lot, while private-lot tows go to the yard of the company the property owner hired. Those are two different places with two different processes. Our page on [finding a towed car in Columbus](/local/towed-car-columbus) lays out where to start for each.",
+        "Inside Columbus, cars removed by police order typically go to the city impound lot, while private-lot tows go to the yard of the company the property owner hired. Those are two different places with two different processes. Our page on [finding a towed car in Columbus](/local/towed-car-columbus) lays out where to start for each, and our [county-wide impound guide](/guides/franklin-county-impound-and-towing) adds suburb and township tows.",
       ],
       bullets: [
         "Write down the company name, the person you spoke to and the amount quoted.",

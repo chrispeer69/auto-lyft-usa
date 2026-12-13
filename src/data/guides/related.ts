@@ -21,6 +21,7 @@ const request: HelpLink = { href: "/request", label: "Request a tow", note: "Sen
 export const DEFAULT_HELP: HelpLink[] = [emergency, roadside, estimate];
 
 export const GUIDE_HELP: Record<string, HelpLink[]> = {
+  "franklin-county-impound-and-towing": [flatbed, jump, estimate],
   "keys-locked-in-running-car-columbus": [{ href: "/towing/car-lockout", label: "Car lockout", note: "A locked door opened while you stay beside the car." }, jump, request],
   "no-spare-inflator-kit-car": [{ href: "/towing/flat-tire-change", label: "Flat tire change", note: "A usable spare fitted, or a ride to the tire shop." }, flatbed, rates],
   "car-running-hot-in-winter": [emergency, flatbed, estimate],

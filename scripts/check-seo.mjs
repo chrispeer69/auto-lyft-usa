@@ -95,6 +95,12 @@ const feedItems = (feed.match(/<item>/g) ?? []).length;
 const guideCount = pages.filter((p) => p.path.startsWith("/guides/")).length;
 if (feedItems !== Math.min(50, guideCount)) errors.push(`/guides/rss.xml: ${feedItems} items for ${guideCount} guides`);
 
+// The Franklin County guide stays linked from the pages that promote it.
+for (const path of ["/", "/areas", "/areas/columbus-oh", "/areas/grove-city-oh", "/local/towed-car-columbus"]) {
+  const p = pages.find((x) => x.path === path);
+  if (!p?.links.includes("/guides/franklin-county-impound-and-towing")) errors.push(`${path}: no link to the Franklin County guide`);
+}
+
 // Uniqueness across indexable pages.
 for (const key of ["title", "description", "h1"]) {
   const seen = new Map();

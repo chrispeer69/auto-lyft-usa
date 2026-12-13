@@ -1,4 +1,5 @@
 ---
+import { FRANKLIN_GUIDE } from "../data/franklin";
 import Base from "../layouts/Base.astro";
 import Hero from "../components/Hero.astro";
 import { PHOTOS } from "../data/photos";
@@ -36,6 +37,7 @@ const schema = [itemListNode(path, [{ name: "Columbus", path: "/areas/columbus-o
         <label for="q"><strong>Find your town or ZIP code</strong></label>
         <div class="search-row"><input id="q" name="q" type="search" placeholder="e.g. Hilliard or 43026" class="search-input" /><button class="btn btn-call" type="submit">Search</button></div>
       </form>
+      <p class="prose">Searching for an impound lot? Read the <a href={FRANKLIN_GUIDE.path}>{FRANKLIN_GUIDE.label}</a> before you drive anywhere.</p>
       <h2>Columbus</h2>
       <p class="prose flush">We cover every Columbus neighborhood. <a href="/areas/columbus-oh">Towing in Columbus by neighborhood</a> · ZIP codes: {COLUMBUS_ZIPS.join(", ")}</p>
       <h2 class="mt-32">Towns and their ZIP codes</h2>

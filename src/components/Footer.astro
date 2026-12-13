@@ -1,4 +1,5 @@
 ---
+import { FRANKLIN_GUIDE } from "../data/franklin";
 import { COMPANY, licenceLine } from "../data/company";
 import { SERVICES, SERVICE_GROUPS, servicePath } from "../data/services/catalog";
 import { CITY_FACTS, cityPath } from "../data/cities/catalog";
@@ -17,6 +18,7 @@ const hubs = [
   { href: "/repair", label: "Repair help" },
   { href: "/questions", label: "Questions" },
   { href: "/guides", label: "Driver guides" },
+  { href: FRANKLIN_GUIDE.path, label: "Franklin County towed cars" },
   { href: "/about", label: "About us" },
   { href: "/us-tow-alliance", label: "US Tow Alliance" },
   { href: "/vip-program", label: "VIP Program" },

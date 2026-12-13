@@ -1,4 +1,5 @@
 ---
+import { FRANKLIN_GUIDE } from "../data/franklin";
 import Base from "../layouts/Base.astro";
 import Hero from "../components/Hero.astro";
 import { PHOTOS, GROUP_PHOTO } from "../data/photos";
@@ -105,6 +106,7 @@ const FACTS = [
       <p class="kicker">Where we go</p>
       <h2 id="area-h">Columbus and the towns around it</h2>
       <p class="prose">Start with <a href="/areas/columbus-oh">towing in Columbus by neighborhood</a>, or find your town below. Each page lists the ZIP codes, the main roads we work and how far it is from our yard.</p>
+      <p class="prose">Car towed, or stranded anywhere in the county? Our <a href={FRANKLIN_GUIDE.path}>{FRANKLIN_GUIDE.label}</a> shows where to look first.</p>
       <div class="cols two auto-cols">
         {byDir.map((g) => (
           <div>

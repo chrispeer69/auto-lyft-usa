@@ -1,7 +1,7 @@
 {
   "default": "2026-12-13",
   "paths": {
-    "/": "2026-11-25",
+    "/": "2026-12-13",
     "/404": "2026-10-13",
     "/about": "2026-12-13",
     "/areas": "2026-12-13",
@@ -81,7 +81,7 @@
     "/guides/car-battery-cold-weather": "2026-11-11",
     "/guides/car-overheating-what-to-do": "2026-11-08",
     "/guides/car-running-hot-in-winter": "2026-12-13",
-    "/guides/car-towed-from-private-lot-ohio": "2026-11-08",
+    "/guides/car-towed-from-private-lot-ohio": "2026-12-13",
     "/guides/car-wont-start-battery-starter-alternator": "2026-12-13",
     "/guides/choosing-a-towing-company-checklist": "2026-11-08",
     "/guides/cold-start-noises-and-warning-lights": "2026-11-26",
@@ -97,6 +97,7 @@
     "/guides/first-freeze-columbus-car-checklist": "2026-12-13",
     "/guides/first-snow-columbus-driving": "2026-11-09",
     "/guides/flat-tire-on-the-interstate": "2026-12-13",
+    "/guides/franklin-county-impound-and-towing": "2026-12-13",
     "/guides/frozen-parking-brake-wheels-wont-roll": "2026-12-09",
     "/guides/how-towing-prices-work-columbus": "2026-11-18",
     "/guides/icy-hill-car-sliding-columbus": "2026-12-13",
