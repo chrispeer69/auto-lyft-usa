@@ -77,7 +77,7 @@ export default {
     },
     {
       q: "Is a flatbed really necessary for a car stuck at Easton?",
-      a: "For many cars, yes, and it is our default. It matters most for all-wheel-drive cars, electric vehicles and anything with a low front bumper, because all four wheels ride on the deck instead of being dragged. A car that can safely go on a wheel lift, with dollies under the other axle when needed, can leave that way instead. Read more on our [flatbed towing](/towing/flatbed-towing) page about why we lean on this type of carrier.",
+      a: "For many cars, yes, and it is our default. It matters most for all-wheel-drive cars, electric vehicles and anything with a low front bumper, because all four wheels ride on the deck instead of being dragged. A car that can safely ride a wheel lift, with its free axle set on dollies when needed, can leave that way instead. Read more on our [flatbed towing](/towing/flatbed-towing) page about why we lean on this type of carrier.",
     },
     {
       q: "How long will I wait for help at Easton?",

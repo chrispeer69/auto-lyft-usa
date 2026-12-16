@@ -87,7 +87,7 @@ export default {
     {
       heading: "When the kit is not enough",
       paragraphs: [
-        "Some situations call for a truck, not a shovel. If the car is down a slope, in a ditch with a drop on one side, or stuck on a highway shoulder near moving traffic, do not try to rock it free. A [winch-out](/towing/winch-out) pulls the car back to solid ground in a controlled way, and if anything is damaged, a flatbed can haul it to your driveway or a mechanic.",
+        "Some situations call for a truck, not a shovel. If the car is down a slope, in a ditch with a drop on one side, or stuck on a highway shoulder near moving traffic, do not try to rock it free. That is a job for a [winch-out](/towing/winch-out): the cable eases the car onto firm ground slowly and under control, and if anything is damaged, a flatbed can haul it to your driveway or a mechanic.",
         "For a dead battery or a flat tire in the cold, our [roadside assistance](/towing/roadside-assistance) service handles it on the spot. If you are unsure what to do first after a winter slide or stall, our [breakdown checklist](/guides/what-to-do-when-your-car-breaks-down-columbus) walks through the order of steps.",
       ],
     },

@@ -62,6 +62,7 @@ export default {
         "Each week our dispatchers add a short guide for electric car drivers. The newest are listed first.",
       ],
       bullets: [
+        "[Buying a Used EV? Ask How It Was Towed Before You Pay](/guides/used-ev-pre-purchase-tow-history): what to ask a seller about past tows and damage, and how a car that will not drive gets home.",
         "[Stranded Out of Town in Your EV: Bringing It Home to Columbus](/guides/ev-long-distance-tow): how to decide between a shop near the breakdown and a long tow back home.",
         "[Your EV Died Inside a Parking Deck: How It Gets Down to the Street](/guides/ev-in-a-parking-garage-low-clearance): what to do while you wait when a dead car is stuck on an upper level.",
         "[Your EV Is Locked and Dark: Dealing With a Flat 12-Volt Battery](/guides/ev-dead-12-volt-battery-south-columbus): why a car with range can still play dead, and how to wake it or get it moved.",

@@ -55,7 +55,7 @@ export default {
       heading: "When it turns into a tow",
       paragraphs: [
         "A boost doesn't always work. The car may wake and then show a fault, refuse to leave Park, or go dark again a minute later. That points past a simple flat battery, and the car should go to a shop that works on your make.",
-        "Here is the catch with a dead EV: if it can't be put into transport mode, the wheels may stay locked. Our operators bring wheel dollies or skates so the locked wheels don't drag. Then the car goes up on a [flatbed](/towing/flatbed-towing) deck, or on a wheel-lift with dollies under the other axle where your manual permits. Either way, every tire is off the pavement. Longer runs go on the deck.",
+        "Here is the catch with a dead EV: if it can't be put into transport mode, the wheels may stay locked. Our operators bring wheel dollies or skates so the locked wheels don't drag. Then the car goes up on a [flatbed](/towing/flatbed-towing) deck, or on a wheel-lift with the other axle riding on dollies where your manual permits. Either way, every tire is off the pavement. Longer runs go on the deck.",
         "When you call, give the dispatcher your car's model and year, its location, garage or street, and whether you can get inside. The dispatcher gives a live estimate of when the truck will reach you and quotes the full price before it rolls.",
       ],
     },

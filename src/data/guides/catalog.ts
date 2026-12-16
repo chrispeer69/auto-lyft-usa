@@ -1,6 +1,7 @@
 /* Driver guides (the blog). Copy for each lives in ./content/<slug>.ts (type Guide). */
 export interface GuideEntry { slug: string; topic: string }
 export const GUIDES: GuideEntry[] = [
+  { slug: "used-ev-pre-purchase-tow-history", topic: "[EV weekly] Buying a used EV: questions about past tows, papers to request, flood and crash signs, a pre-purchase shop scan, bringing a non-running EV home with all wheels up, EV rate card" },
   { slug: "franklin-county-impound-and-towing", topic: "Franklin County impound and towing: trace a towed car by who ordered the tow (city, private lot, suburb or sheriff), get it home, county town pages, price example" },
   { slug: "keys-locked-in-running-car-columbus", topic: "Winter warm-up lockout: engine running with the doors locked, people and fumes first, what to tell dispatch, how the door is opened, cost" },
   { slug: "no-spare-inflator-kit-car", topic: "Flat on a car with no spare: reading the damage, when the sealant kit is worth trying, when the car rides to a tire shop, sample prices, trunk check" },

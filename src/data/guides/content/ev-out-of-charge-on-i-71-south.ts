@@ -6,7 +6,7 @@ export default {
   description: "Your electric car ran flat on I-71 south of Columbus. What zero really means, why a jump won't add range, and how we carry it to a charger. (614) 714-5785.",
   date: "2026-11-11",
   readMinutes: 5,
-  excerpt: "An electric car at zero on the interstate can't be fixed with a can of gas or a jump. Here is what to do on the shoulder, what to tell dispatch, and how the car gets to a working charger.",
+  excerpt: "An electric car at zero on the interstate can't be fixed with a can of gas or a jump. Here is what to do on the shoulder, what the dispatcher needs to hear, and how the car reaches a working charger.",
   body: [
     {
       heading: "The quick answer",

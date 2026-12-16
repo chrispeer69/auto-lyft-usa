@@ -55,7 +55,7 @@ export default {
         "Do not charge it until a qualified EV technician has inspected the pack.",
         "Call your insurer early; they may want it moved to a salvage or EV-capable facility.",
         "Give whoever holds the car your make, model and year so they can pull the maker's emergency response guide.",
-        "If you see smoke, hear hissing or popping, or smell something sharp, move away and call 911 first.",
+        "Smoke, a hiss, a popping noise or a sharp smell means one thing: back away and call 911 first.",
       ],
     },
     {

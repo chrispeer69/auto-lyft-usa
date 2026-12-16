@@ -65,7 +65,7 @@ export default {
       heading: "While you wait for the truck",
       paragraphs: [
         "Keep the phone charged and the ringer up, because the driver may call as they approach to check your direction of travel and which shoulder the car is sitting on. If you are sitting in the car in cold weather, run the engine in short bursts only if the tailpipe is clear, and crack a window. In summer, an overheated engine should be left alone with the hood closed until it cools; our guide on [what to do when a car overheats](/guides/car-overheating-what-to-do) explains why.",
-        "Gather what you will need away from the car: wallet, phone charger, any medication, a child seat if you will ride along. If you hope to ride along in the truck cab, ask the dispatcher when you call so seating can be sorted out before the driver arrives.",
+        "Collect what you would want with you if you leave the car: wallet, phone charger, any medication, a child seat if you will ride along. If you hope to ride along in the truck cab, ask the dispatcher when you call so seating can be sorted out before the driver arrives.",
         "If a tow truck you did not call shows up and offers to take the car, you are not obliged to accept. Wait for the company you arranged, and ask the arriving driver to confirm the company name and your name before anything is hooked up.",
       ],
     },

@@ -65,7 +65,7 @@ export default {
     {
       heading: "How a long EV tow runs",
       paragraphs: [
-        "Whatever the distance, an electric car leaves the pavement completely: all four tires come up. On a short hop, a wheel-lift with dollies under the other axle can be fine if your owner's manual allows it. Some manuals put a distance limit on that method, so a long run home goes on the deck of a [flatbed](/towing/flatbed-towing).",
+        "Whatever the distance, an electric car leaves the pavement completely: all four tires come up. On a short hop, a wheel-lift with the other axle set on dollies can be fine if your owner's manual allows it. Some manuals put a distance limit on that method, so a long run home goes on the deck of a [flatbed](/towing/flatbed-towing).",
         "The car is pulled up the bed in transport mode, or rolled on skates if the wheels are locked. Straps go around the tires, not under the floor, so nothing presses on the battery pack. Then it stays on that one truck, with that one driver, from pickup to drop-off.",
         "Our [long-distance towing](/towing/long-distance-towing) page lists the routes we run across Ohio and into the neighboring states. The dispatcher will tell you straight away if a trip is outside what we do.",
       ],
