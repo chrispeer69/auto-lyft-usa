@@ -18,7 +18,7 @@ export default {
     {
       heading: "Tires lose pressure as the air cools",
       paragraphs: [
-        "Air contracts as it cools. A common rule of thumb is that a tire loses about one pound per square inch for every 10-degree drop. Set your pressures on a 75-degree September afternoon, and a 35-degree October morning can leave every tire several pounds low. That is often enough to switch on the tire pressure warning light, which is why so many dashboards light up on the first cold day.",
+        "Air contracts as it cools. A common rule of thumb is that a tire loses about one pound per square inch for every 10-degree drop. Set your pressures on a 75-degree September afternoon, and a 35-degree October morning can leave every tire several pounds low. That is often enough to switch on the tire pressure warning light, and that is why the little horseshoe symbol greets so many drivers on the season's first chilly morning.",
         "Check pressure when the car has sat overnight, before you drive, and fill to the pressure listed on the door-jamb placard rather than the maximum printed on the sidewall. If one tire keeps dropping faster than the others, it probably has a slow leak, from a nail or a corroded rim edge, that the cold has made worse. Getting that fixed now is cheaper than a [flat tire change](/towing/flat-tire-change) on the shoulder of I-270 in December.",
       ],
     },

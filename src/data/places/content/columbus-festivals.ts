@@ -61,7 +61,7 @@ export default {
     },
     {
       q: "Will you tow my motorcycle from a festival parking area?",
-      a: "Yes. We carry motorcycles on our flatbeds using wheel chocks and soft straps that protect the paint and bodywork. Tell the dispatcher the make and model and whether the bike can roll. Our standard towing rates apply, and you hear the full price before the truck is sent. If the bike was dropped, mention any leaking fluid or bent levers too.",
+      a: "Yes. We carry motorcycles on our flatbeds using wheel chocks and soft straps that protect the paint and bodywork. Tell the dispatcher the make and model and whether the bike can roll. Our standard towing rates apply, and dispatch gives you the whole price before a driver heads out. If the bike was dropped, mention any leaking fluid or bent levers too.",
     },
     {
       q: "My car was towed from a residential street near Goodale Park. Who has it?",

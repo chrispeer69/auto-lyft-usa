@@ -1,6 +1,7 @@
 /* Driver guides (the blog). Copy for each lives in ./content/<slug>.ts (type Guide). */
 export interface GuideEntry { slug: string; topic: string }
 export const GUIDES: GuideEntry[] = [
+  { slug: "hybrid-towing-basics", topic: "[EV weekly] Towing a hybrid: mild, full and plug-in types, the 12-volt battery that fakes a dead car, why every wheel leaves the road, checks before calling, 911 signs, what to tell dispatch" },
   { slug: "flatbed-vs-wheel-lift-which-tow-do-you-need", topic: "Flatbed or wheel-lift in a Columbus winter: how drivetrain, EVs, crash or ice damage, frozen brakes, low cars and tight garages decide the truck, dollies, the four facts to give dispatch, winch-out vs. tow, same price either truck" },
   { slug: "car-leaking-fluid-on-snow-columbus", topic: "Winter leak check in Columbus: reading the stain a parked car leaves on snow, harmless slush and condensation vs. oil, coolant, transmission, brake fluid and fuel, drive-or-tow by fluid, flatbed to the shop, tow costs" },
   { slug: "used-ev-pre-purchase-tow-history", topic: "[EV weekly] Buying a used EV: questions about past tows, papers to request, flood and crash signs, a pre-purchase shop scan, bringing a non-running EV home with all wheels up, EV rate card" },

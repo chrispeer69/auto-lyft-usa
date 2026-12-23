@@ -62,12 +62,12 @@ export default {
         "Each week our dispatchers add a short guide for electric car drivers. The newest are listed first.",
       ],
       bullets: [
+        "[Your Hybrid Needs a Tow: Two Batteries, One Loading Rule](/guides/hybrid-towing-basics): how mild, full and plug-in hybrids differ, and why each one rides with every tire lifted.",
         "[Buying a Used EV? Ask How It Was Towed Before You Pay](/guides/used-ev-pre-purchase-tow-history): what to ask a seller about past tows and damage, and how a car that will not drive gets home.",
         "[Stranded Out of Town in Your EV: Bringing It Home to Columbus](/guides/ev-long-distance-tow): how to decide between a shop near the breakdown and a long tow back home.",
         "[Your EV Died Inside a Parking Deck: How It Gets Down to the Street](/guides/ev-in-a-parking-garage-low-clearance): what to do while you wait when a dead car is stuck on an upper level.",
         "[Your EV Is Locked and Dark: Dealing With a Flat 12-Volt Battery](/guides/ev-dead-12-volt-battery-south-columbus): why a car with range can still play dead, and how to wake it or get it moved.",
         "[Stuck at the Plug: When Your EV Won't Unlatch, Wake or Leave a Charger](/guides/ev-stuck-at-a-charger): what to try when the cable stays locked or the car won't start after a session.",
-        "[Your EV Hit Zero on I-71 South](/guides/ev-out-of-charge-on-i-71-south): what an empty pack means on the interstate, and how the car reaches a working plug.",
       ],
     },
     {

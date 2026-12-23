@@ -62,7 +62,7 @@ export default {
       heading: "Getting a damaged EV moved on the south side",
       paragraphs: [
         "Auto Lyft USA works out of Harrisburg Pike, close to I-71, I-70 and I-270 on the southwest side, and we move electric cars after crashes around [Grove City](/areas/grove-city-oh), [Groveport](/areas/groveport-oh) and the rest of Central Ohio. A wrecked EV goes with every wheel off the road, and the dispatcher asks about smoke, smells and warning lights before a truck is sent. Our [accident towing](/towing/accident-towing) page covers the scene itself, and [what to do after a crash in Ohio](/guides/after-a-car-accident-ohio) covers the first hour.",
-        "EV tows are billed on our EV card, listed on the [rates page](/rates), and you hear the full price before the truck rolls. Call (614) 714-5785 or [request a tow](/request).",
+        "EV tows are billed on our EV card, listed on the [rates page](/rates), and dispatch quotes the whole bill before anyone is sent. Call (614) 714-5785 or [request a tow](/request).",
       ],
     },
   ],
