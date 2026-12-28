@@ -60,7 +60,7 @@ export default {
       heading: "Getting back on the road",
       paragraphs: [
         "For a driver who earns by the trip, the best outcome is a fix on scene. A [jump start](/towing/jump-start) gets a flat battery running again, and the driver can tell you whether it is holding a charge or needs replacing before your next shift. A spare goes on through our [flat tire change](/towing/flat-tire-change) service, and an empty tank gets enough fuel to reach a station.",
-        "Each of those is the $75 roadside flat fee with $4 added for every mile our truck drives from the yard on Harrisburg Pike. Late shifts cost more. Overnight work, 10 PM until 6 AM, bills a $150 surcharge; Saturdays and Sundays carry $50. The dispatcher quotes the total up front, plus a live arrival estimate for your spot.",
+        "A jump or a tire swap is the $75 roadside flat fee with $4 added for every mile our truck drives from the yard on Harrisburg Pike. A [fuel delivery](/towing/fuel-delivery) is $75 plus the fuel itself, billed at three times the pump price, with the same mileage. Late shifts cost more. Overnight work, 10 PM until 6 AM, bills a $150 surcharge; Saturdays and Sundays carry $50. The dispatcher quotes the total up front, plus a live arrival estimate for your spot.",
         "If it needs a shop, ask for one that can look at the car the same day. Our [repair shop towing](/towing/repair-shop-towing) delivers it wherever you choose; the tow itself bills a $125 hook-up, then $7 per mile with your car loaded, and the [rates page](/rates) lists every line. A car with warning lights and a strange noise may not be a battery at all; our [no-start guide on batteries, starters and alternators](/guides/car-wont-start-battery-starter-alternator) helps you sort it out. Keep the receipt with your other driving records.",
         "We don't repair cars ourselves. No regular mechanic? Ask dispatch for an independent partner shop; it will diagnose the car and price the job before any work begins.",
       ],
@@ -68,7 +68,7 @@ export default {
     {
       heading: "Stalled? Call us",
       paragraphs: [
-        "We run 24-7 from the southwest side, covering Hilltop, Franklinton and Galloway out to [Grove City](/areas/grove-city-oh) and the rest of Columbus. Ring (614) 714-5785 any hour, or [request a tow](/request) from your phone's browser, and the dispatcher will start with the [roadside assistance](/towing/roadside-assistance) fix that puts you back on the app.",
+        "We run 24-7 from the southwest side, covering Hilltop, Franklinton and Galloway out to [Grove City](/areas/grove-city-oh) and the rest of Columbus. Ring (614) 714-5785 at whatever hour the car quits, or [request a tow](/request) from your phone's browser, and the dispatcher will start with the [roadside assistance](/towing/roadside-assistance) fix that puts you back on the app.",
       ],
     },
   ],
@@ -79,11 +79,11 @@ export default {
     },
     {
       q: "Can you get my car running so I can finish my shift?",
-      a: "Often, yes. Dead batteries, flat tires with a usable spare and empty tanks are handled on scene for the $75 roadside flat fee plus $4 per mile from our yard.",
+      a: "Often, yes. A dead battery or a flat with a usable spare is handled on scene for the $75 roadside flat fee plus $4 per mile from our yard. Running dry is $75 plus fuel at three times pump price.",
     },
     {
       q: "Does it cost more to call late at night?",
-      a: "Yes. Overnight calls, 10 PM to 6 AM, carry a $150 surcharge, and Saturday or Sunday calls carry $50. You get the total on the phone first.",
+      a: "Yes. The overnight window, 10 PM through 6 AM, adds $150, and Saturday or Sunday calls carry $50. You get the total on the phone first.",
     },
     {
       q: "Why do gig cars lose batteries more in winter?",
