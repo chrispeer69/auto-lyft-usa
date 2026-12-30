@@ -80,7 +80,7 @@ export default {
     {
       heading: "Read next",
       paragraphs: [
-        "If your car died at a station instead of at home, our guide to an [EV stuck at a charger](/guides/ev-stuck-at-a-charger) covers cable releases and what to try in order. If it went dark on an upper level of a parking deck, read how a [dead EV gets down from a parking garage](/guides/ev-in-a-parking-garage-low-clearance). For transport mode and how an electric car rides on the truck, read [what to know before your electric car is towed](/guides/towing-an-electric-car).",
+        "If your car died at a station instead of at home, our guide to an [EV stuck at a charger](/guides/ev-stuck-at-a-charger) covers cable releases and what to try in order. If it went dark on an upper level of a parking deck, read how a [dead EV gets down from a parking garage](/guides/ev-in-a-parking-garage-low-clearance). For transport mode and how an electric car rides on the truck, read [what to know before your electric car is towed](/guides/towing-an-electric-car). If the car quit after sliding into a snowbank, see [what to do when your EV slides off a snowy road](/guides/ev-slid-off-road-snow-winch-out).",
       ],
     },
   ],
