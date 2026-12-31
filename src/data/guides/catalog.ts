@@ -1,6 +1,7 @@
 /* Driver guides (the blog). Copy for each lives in ./content/<slug>.ts (type Guide). */
 export interface GuideEntry { slug: string; topic: string }
 export const GUIDES: GuideEntry[] = [
+  { slug: "steam-or-smoke-from-hood-winter-columbus", topic: "Vapor or smoke from under the hood in a Columbus winter: slush and brine boiling off hot parts vs. coolant, oil, wiring, belt, brake and fuel signs by color and smell, 911 signs, a roadside routine, drive-on vs. flatbed tow, tow costs" },
   { slug: "ev-slid-off-road-snow-winch-out", topic: "[EV weekly] Electric car slid off a snowy road: 911 signs, why spinning tires sink an EV, a look underneath, winch-out vs. a tow with all wheels up, recovery points, south-side slide-off spots, winch and EV rate card" },
   { slug: "rideshare-delivery-driver-breakdown-columbus", topic: "Rideshare and delivery drivers in a Columbus winter: why holiday-season gig shifts drain batteries and hurt tires, a pre-shift check, a breakdown with a rider or order aboard, what to tell dispatch, on-scene fixes vs. a same-day shop tow, late-night and weekend rates" },
   { slug: "steering-wheel-locked-key-wont-turn", topic: "Cold-morning steering lock in Columbus: why the key won't turn, the wheel-and-key wiggle, Park check, spare key, what not to force, push-button electric locks, when to call, tow with a locked wheel, parking habits" },
